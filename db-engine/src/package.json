@@ -1,0 +1,12 @@
+{
+  "name": "custom-rdbms-engine",
+  "version": "1.0.0",
+  "description": "A simple relational database engine with SQL-like interface",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "repl": "node src/repl/repl.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

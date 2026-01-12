@@ -1,0 +1,14 @@
+{
+  "name": "pesapal-rdbms-challenge",
+  "private": true,
+  "workspaces": [
+    "db-engine",
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "db:repl": "node db-engine/src/repl/repl.js",
+    "api": "node api/src/server.js",
+    "web": "npm run dev --prefix web"
+  }
+}
