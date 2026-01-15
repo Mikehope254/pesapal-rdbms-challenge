@@ -1,8 +1,8 @@
-const readline = require("readline");
-const Database = require("../database/Database");
+import { createInterface } from "readline";
+import Database from "../database/Database";
 // SQL parser here
 
-const rl = readline.createInterface({
+const rl = createInterface({
   input: process.stdin,
   output: process.stdout,
   prompt: "SQL> ",

@@ -1,3 +1,6 @@
+import Schema from "./Schema.js";
+import Table from "./Table.js";
+
 class Database {
   constructor(name = "default") {
     this.name = name;
@@ -8,6 +11,8 @@ class Database {
     if (this.tables[tableName]) {
       throw new Error(`Table '${tableName}' already exists`);
     }
+
+    const schema = new Schema(schemaDefinition);
 
     this.tables[tableName] = {
       name: tableName,
@@ -29,4 +34,4 @@ class Database {
   }
 }
 
-module.exports = Database;
+export default Database;

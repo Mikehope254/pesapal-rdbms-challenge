@@ -1,10 +1,12 @@
-const Database = require("./database/Database");
+import Database from "./database/Database.js";
 
-const db = new Database("test_db");
+const db = new Database();
 
 db.createTable("users", {
-  id: "INT",
-  name: "STRING",
+  id: { type: "INT", primaryKey: true },
+  email: { type: "STRING", unique: true },
+  name: { type: "STRING", notNull: true },
+  isActive: { type: "BOOLEAN" },
 });
 
 console.log(db.listTables());
